@@ -1037,6 +1037,7 @@ GameObject:
   - component: {fileID: 7078413349981699615}
   - component: {fileID: 1833604878433395614}
   - component: {fileID: 3741525176996604791}
+  - component: {fileID: 7167250968752175038}
   m_Layer: 5
   m_Name: GameGUI
   m_TagString: Untagged
@@ -1155,6 +1156,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 262d1aa3db158024b93ebf53e30d6c6d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Core::MenuController
+--- !u!114 &7167250968752175038
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7928032189454681063}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9130e2750de66b44e89159a01eb2cf1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Core::AudioController
+  bgmSource: {fileID: 0}
+  sfxSource: {fileID: 0}
+  bgmSlider: {fileID: 9115926898648685011}
+  sfxSlider: {fileID: 6989680924015689926}
 --- !u!1001 &81766850259518641
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1267,6 +1284,30 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9196413880865987938, guid: 388487cfb20708e488fe3fbbe353caf6, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9196413880865987938, guid: 388487cfb20708e488fe3fbbe353caf6, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 7167250968752175038}
+    - target: {fileID: 9196413880865987938, guid: 388487cfb20708e488fe3fbbe353caf6, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 9196413880865987938, guid: 388487cfb20708e488fe3fbbe353caf6, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: updateBGM
+      objectReference: {fileID: 0}
+    - target: {fileID: 9196413880865987938, guid: 388487cfb20708e488fe3fbbe353caf6, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: AudioController, Core
+      objectReference: {fileID: 0}
+    - target: {fileID: 9196413880865987938, guid: 388487cfb20708e488fe3fbbe353caf6, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1277,6 +1318,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 400481009595757046, guid: 388487cfb20708e488fe3fbbe353caf6, type: 3}
   m_PrefabInstance: {fileID: 81766850259518641}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &9115926898648685011 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 9196413880865987938, guid: 388487cfb20708e488fe3fbbe353caf6, type: 3}
+  m_PrefabInstance: {fileID: 81766850259518641}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &7911137269357521642
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1288,6 +1340,30 @@ PrefabInstance:
     - target: {fileID: 857655553490530949, guid: bae950c359326d54bba540bc5262544a, type: 3}
       propertyPath: m_Name
       value: SFXSlider
+      objectReference: {fileID: 0}
+    - target: {fileID: 921642163076278828, guid: bae950c359326d54bba540bc5262544a, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 921642163076278828, guid: bae950c359326d54bba540bc5262544a, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 7167250968752175038}
+    - target: {fileID: 921642163076278828, guid: bae950c359326d54bba540bc5262544a, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 921642163076278828, guid: bae950c359326d54bba540bc5262544a, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: updateSFX
+      objectReference: {fileID: 0}
+    - target: {fileID: 921642163076278828, guid: bae950c359326d54bba540bc5262544a, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: AudioController, Core
+      objectReference: {fileID: 0}
+    - target: {fileID: 921642163076278828, guid: bae950c359326d54bba540bc5262544a, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 2434524735859286185, guid: bae950c359326d54bba540bc5262544a, type: 3}
       propertyPath: m_AnchorMax.x
@@ -1399,6 +1475,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 8701514063837383703, guid: bae950c359326d54bba540bc5262544a, type: 3}
   m_PrefabInstance: {fileID: 7911137269357521642}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &6989680924015689926 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 921642163076278828, guid: bae950c359326d54bba540bc5262544a, type: 3}
+  m_PrefabInstance: {fileID: 7911137269357521642}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &8416783612526584043
 PrefabInstance:
   m_ObjectHideFlags: 0

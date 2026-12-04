@@ -346,6 +346,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee2e4a53ad6af4e438671eac79d0dc08, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Core::GameOverController
+  bgmSource: {fileID: 0}
+  level1Music: {fileID: 8300000, guid: ee194aae9095ad24197a0b17b6d5b804, type: 3}
+  level2Music: {fileID: 8300000, guid: 1f856465f1a2dd64c8a7bfcaf4f8f538, type: 3}
+  level3Music: {fileID: 8300000, guid: a55311a252f4ffd4982e50193f1c3ee7, type: 3}
+  caughtMusic: {fileID: 8300000, guid: 8c8994b54547b284790e60eac07b9be9, type: 3}
 --- !u!65 &2967588011083560500
 BoxCollider:
   m_ObjectHideFlags: 0
