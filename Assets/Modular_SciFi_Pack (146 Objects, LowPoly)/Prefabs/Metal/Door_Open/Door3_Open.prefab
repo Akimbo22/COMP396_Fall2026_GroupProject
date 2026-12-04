@@ -421,7 +421,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8ba3166e76dc8f84a828d17afee20eea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ModularSciFiPack.SimpleSlidingDoor
-  motion: 1
+  motion: 0
   openDistance: 2.5
   openTime: 0.6
   slideAmount: 0.95
