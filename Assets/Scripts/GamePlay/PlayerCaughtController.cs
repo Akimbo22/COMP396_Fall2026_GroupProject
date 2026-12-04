@@ -10,6 +10,13 @@ public class PlayerCaughtController : MonoBehaviour
     [SerializeField] private Image bottomBar;
     [SerializeField] private TMP_Text status;
 
+    private float outOfTime;
+
+    private void Start()
+    {
+        outOfTime = 0f;
+    }
+
     private void OnTriggerEnter(Collider other)
     {
         if(other.CompareTag("Player"))
@@ -19,6 +26,7 @@ public class PlayerCaughtController : MonoBehaviour
             bottomBar.color = Color.red;
         }
     }
+
     private void OnTriggerExit(Collider other)
     {
         if (other.CompareTag("Player"))
@@ -26,13 +34,25 @@ public class PlayerCaughtController : MonoBehaviour
             status.text = "- STATUS -\nSECURE";
             topBar.color = Color.darkTurquoise;
             bottomBar.color = Color.darkTurquoise;
+
+            outOfTime = 0f;
         }
     }
-    private void OnCollisionEnter(Collision collision)
+
+    private void Update()
     {
-        if (collision.gameObject.CompareTag("Player"))
+        // This will simply revert the colors in case you killed the enemy while in their trigger
+        if(topBar.color == Color.red)
         {
-            SceneManager.LoadScene("GameOver");
+            outOfTime += Time.deltaTime;
+            if(outOfTime > 5f)
+            {
+                status.text = "- STATUS -\nSECURE";
+                topBar.color = Color.darkTurquoise;
+                bottomBar.color = Color.darkTurquoise;
+
+                outOfTime = 0f;
+            }
         }
     }
 }
