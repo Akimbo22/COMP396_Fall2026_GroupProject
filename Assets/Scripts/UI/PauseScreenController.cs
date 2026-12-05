@@ -4,6 +4,8 @@ using UnityEngine.InputSystem;
 public class PauseScreenController : MonoBehaviour
 {
     [SerializeField] private GameObject pauseScreen;
+    [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private AudioClip buttonSFX;
 
     private void Start()
     {
@@ -14,7 +16,9 @@ public class PauseScreenController : MonoBehaviour
     {
         if(Input.GetKeyDown(KeyCode.Escape))
         {
-            if(!pauseScreen.activeInHierarchy)
+            sfxSource.clip = buttonSFX;
+            sfxSource.Play();
+            if (!pauseScreen.activeInHierarchy)
             {
                 Cursor.lockState = CursorLockMode.None;
                 Cursor.visible = true;

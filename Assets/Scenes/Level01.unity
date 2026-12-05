@@ -6364,6 +6364,10 @@ PrefabInstance:
       propertyPath: bottomBar
       value: 
       objectReference: {fileID: 2057680912}
+    - target: {fileID: 6625370483809400193, guid: b0d15748d7c36be4da7224de0a215c55, type: 3}
+      propertyPath: sfxSource
+      value: 
+      objectReference: {fileID: 2031187317}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7390,6 +7394,10 @@ PrefabInstance:
       propertyPath: bottomBar
       value: 
       objectReference: {fileID: 2057680912}
+    - target: {fileID: 6625370483809400193, guid: b0d15748d7c36be4da7224de0a215c55, type: 3}
+      propertyPath: sfxSource
+      value: 
+      objectReference: {fileID: 2031187317}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7835,6 +7843,10 @@ PrefabInstance:
       propertyPath: bottomBar
       value: 
       objectReference: {fileID: 2057680912}
+    - target: {fileID: 6625370483809400193, guid: b0d15748d7c36be4da7224de0a215c55, type: 3}
+      propertyPath: sfxSource
+      value: 
+      objectReference: {fileID: 2031187317}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -10138,6 +10150,10 @@ PrefabInstance:
       propertyPath: bottomBar
       value: 
       objectReference: {fileID: 2057680912}
+    - target: {fileID: 6625370483809400193, guid: b0d15748d7c36be4da7224de0a215c55, type: 3}
+      propertyPath: sfxSource
+      value: 
+      objectReference: {fileID: 2031187317}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -15606,6 +15622,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 985086013970744788, guid: 7e2d8ed6c90c41f40a272a59b39dce89, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1307122051597647661, guid: 7e2d8ed6c90c41f40a272a59b39dce89, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.08469
@@ -16209,6 +16229,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7113931140214104039, guid: 0c7ce028ad96f2940997a153600daf80, type: 3}
+      propertyPath: _dyingSFX
+      value: 
+      objectReference: {fileID: 8300000, guid: d4c3217ee83c5c447a2a8b95f25e5a14, type: 3}
+    - target: {fileID: 7113931140214104039, guid: 0c7ce028ad96f2940997a153600daf80, type: 3}
+      propertyPath: sfxSource
+      value: 
+      objectReference: {fileID: 2031187317}
     - target: {fileID: 8440738179613314640, guid: 0c7ce028ad96f2940997a153600daf80, type: 3}
       propertyPath: m_Name
       value: MainPlayer
@@ -16314,6 +16342,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1833604878433395614, guid: 42a12dad62e2b0d43b1b0515cba135ec, type: 3}
+      propertyPath: buttonSFX
+      value: 
+      objectReference: {fileID: 8300000, guid: 445a7871a68ef9441881244e51668ade, type: 3}
+    - target: {fileID: 1833604878433395614, guid: 42a12dad62e2b0d43b1b0515cba135ec, type: 3}
+      propertyPath: sfxSource
+      value: 
+      objectReference: {fileID: 2031187317}
     - target: {fileID: 2980518347113689951, guid: 42a12dad62e2b0d43b1b0515cba135ec, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -16326,6 +16362,14 @@ PrefabInstance:
       propertyPath: m_AnchorMin.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3741525176996604791, guid: 42a12dad62e2b0d43b1b0515cba135ec, type: 3}
+      propertyPath: buttonSFX
+      value: 
+      objectReference: {fileID: 8300000, guid: 445a7871a68ef9441881244e51668ade, type: 3}
+    - target: {fileID: 3741525176996604791, guid: 42a12dad62e2b0d43b1b0515cba135ec, type: 3}
+      propertyPath: sfxSource
+      value: 
+      objectReference: {fileID: 2031187317}
     - target: {fileID: 4385221388284456994, guid: 42a12dad62e2b0d43b1b0515cba135ec, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0

@@ -3394,6 +3394,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Core::TitleMenuController
   optionsScreen: {fileID: 1752057849}
   htpScreen: {fileID: 1218416854}
+  sfxSource: {fileID: 1573892378}
+  buttonSFX: {fileID: 8300000, guid: 445a7871a68ef9441881244e51668ade, type: 3}
 --- !u!114 &1991916991
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3423,7 +3425,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Core::MusicPlayer
   bgmSource: {fileID: 54112184}
-  menuMusic: {fileID: 8300000, guid: 3a343dccec27eed45ae71e14558b07ff, type: 3}
+  menuMusic: {fileID: 8300000, guid: cded9de61bda24e449280f67173bfbd0, type: 3}
 --- !u!1 &2022459592
 GameObject:
   m_ObjectHideFlags: 0

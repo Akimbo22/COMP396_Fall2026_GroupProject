@@ -249,6 +249,8 @@ MonoBehaviour:
   topBar: {fileID: 0}
   bottomBar: {fileID: 0}
   status: {fileID: 0}
+  sfxSource: {fileID: 0}
+  caughtSFX: {fileID: 8300000, guid: d48c9ebfe6077ae41b5ed2c70ff44b96, type: 3}
 --- !u!198 &2282752306561197789
 ParticleSystem:
   m_ObjectHideFlags: 0

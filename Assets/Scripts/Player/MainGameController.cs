@@ -7,7 +7,8 @@ public class MainGameController : MonoBehaviour
     [SerializeField] private GameObject _playerPrefab;
     [SerializeField] private GameObject _playerFollowCam;
     [SerializeField] private GameObject _mainCam;
-    //[SerializeField] private AudioClip _dyingSFX;
+    [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private AudioClip _dyingSFX;
 
     private void OnEnable()
     {
@@ -29,17 +30,18 @@ public class MainGameController : MonoBehaviour
 
     private void DebugEventLog(GameObject go, GameObjectEventType eventType)
     {
-        //switch (eventType)
-        //{
-        //    case GameObjectEventType.Death:
-        //        AudioSource.PlayClipAtPoint(_dyingSFX, go.transform.position);
-        //        break;
-        //    case GameObjectEventType.SpawnParticle:
-        //        Debug.Log($"[GameObjectEventType] - {go.name} at {go.transform.position} on an event of {eventType}");
-        //        break;
-        //    case GameObjectEventType.None:
-        //    default:
-        //        break;
-        //}
+        switch (eventType)
+        {
+            case GameObjectEventType.Death:
+                sfxSource.clip = _dyingSFX;
+                sfxSource.Play();
+                break;
+            case GameObjectEventType.SpawnParticle:
+                Debug.Log($"[GameObjectEventType] - {go.name} at {go.transform.position} on an event of {eventType}");
+                break;
+            case GameObjectEventType.None:
+            default:
+                break;
+        }
     }
 }

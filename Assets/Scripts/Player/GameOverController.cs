@@ -50,7 +50,7 @@ public class GameOverController : MonoBehaviour
         if (other.CompareTag("Enemy"))
         {
             timeSeen += Time.deltaTime;
-            if(timeSeen > 10f)
+            if(timeSeen > 7f)
             {
                 Cursor.lockState = CursorLockMode.None;
                 Cursor.visible = true;

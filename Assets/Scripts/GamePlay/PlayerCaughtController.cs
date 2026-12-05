@@ -10,6 +10,9 @@ public class PlayerCaughtController : MonoBehaviour
     [SerializeField] private Image bottomBar;
     [SerializeField] private TMP_Text status;
 
+    [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private AudioClip caughtSFX;
+
     private float outOfTime;
 
     private void Start()
@@ -21,6 +24,11 @@ public class PlayerCaughtController : MonoBehaviour
     {
         if(other.CompareTag("Player"))
         {
+            if(gameObject.CompareTag("Enemy"))
+            {
+                sfxSource.clip = caughtSFX;
+                sfxSource.Play();
+            }
             status.text = "- STATUS -\nALERT";
             topBar.color = Color.red;
             bottomBar.color = Color.red;

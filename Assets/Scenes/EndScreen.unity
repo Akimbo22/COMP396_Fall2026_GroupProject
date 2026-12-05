@@ -1017,6 +1017,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 262d1aa3db158024b93ebf53e30d6c6d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Core::MenuController
+  sfxSource: {fileID: 484492827}
+  buttonSFX: {fileID: 8300000, guid: 445a7871a68ef9441881244e51668ade, type: 3}
 --- !u!114 &1385938428
 MonoBehaviour:
   m_ObjectHideFlags: 0

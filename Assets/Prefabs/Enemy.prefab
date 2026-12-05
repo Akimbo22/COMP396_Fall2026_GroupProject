@@ -236,6 +236,8 @@ MonoBehaviour:
   topBar: {fileID: 0}
   bottomBar: {fileID: 0}
   status: {fileID: 0}
+  sfxSource: {fileID: 0}
+  caughtSFX: {fileID: 8300000, guid: d48c9ebfe6077ae41b5ed2c70ff44b96, type: 3}
 --- !u!95 &4945628578953048515 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 9500000, guid: fcb334eb247ae3e488abb081c847cf09, type: 3}
