@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 public class GameOverController : MonoBehaviour
 {
     private float timeSeen;
+    private float enemyDeadTimer;
 
     [SerializeField] private AudioSource bgmSource;
     [SerializeField] private AudioClip level1Music;
@@ -17,7 +18,7 @@ public class GameOverController : MonoBehaviour
         UnityEngine.SceneManagement.Scene scene = SceneManager.GetActiveScene();
         string sceneName = scene.name;
 
-        bgmSource = FindAnyObjectByType<AudioSource>();
+        bgmSource = FindFirstObjectByType<AudioSource>();
 
         if(sceneName == "Level01")
         {
@@ -34,6 +35,7 @@ public class GameOverController : MonoBehaviour
 
         bgmSource.Play();
         timeSeen = 0;
+        enemyDeadTimer = 0;
     }
 
     private void OnTriggerEnter(Collider other)
@@ -50,7 +52,7 @@ public class GameOverController : MonoBehaviour
         if (other.CompareTag("Enemy"))
         {
             timeSeen += Time.deltaTime;
-            if(timeSeen > 7f)
+            if(timeSeen >= 7f)
             {
                 Cursor.lockState = CursorLockMode.None;
                 Cursor.visible = true;
@@ -60,7 +62,7 @@ public class GameOverController : MonoBehaviour
         if(other.CompareTag("Boss"))
         {
             timeSeen += Time.deltaTime;
-            if (timeSeen > 5f)
+            if (timeSeen >= 5f)
             {
                 Cursor.lockState = CursorLockMode.None;
                 Cursor.visible = true;

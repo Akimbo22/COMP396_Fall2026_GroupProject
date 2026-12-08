@@ -6299,6 +6299,7 @@ PrefabInstance:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 819374567}
   - {fileID: 481106238}
   - {fileID: 1424546702}
   - {fileID: 2052224753}
@@ -6314,5 +6315,4 @@ SceneRoots:
   - {fileID: 684609578}
   - {fileID: 664023477}
   - {fileID: 815165482}
-  - {fileID: 819374567}
   - {fileID: 1761374103}

@@ -53,7 +53,7 @@ public class PlayerCaughtController : MonoBehaviour
         if(topBar.color == Color.red)
         {
             outOfTime += Time.deltaTime;
-            if(outOfTime > 5f)
+            if(outOfTime > 7f)
             {
                 status.text = "- STATUS -\nSECURE";
                 topBar.color = Color.darkTurquoise;
