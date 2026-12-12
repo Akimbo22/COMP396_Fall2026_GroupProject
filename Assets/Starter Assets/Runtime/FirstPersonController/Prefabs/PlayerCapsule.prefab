@@ -80,6 +80,7 @@ GameObject:
   - component: {fileID: 5667368348762039654}
   - component: {fileID: -3745237183372396548}
   - component: {fileID: 2967588011083560500}
+  - component: {fileID: 6843789008747007529}
   m_Layer: 8
   m_Name: PlayerCapsule
   m_TagString: Player
@@ -310,7 +311,13 @@ MonoBehaviour:
   _bulletPrefab: {fileID: 6156521412574055426, guid: c5ca125285e1fa548b1b0f9506951c85, type: 3}
   _spawnPoint: {fileID: 6314063961338191515}
   _forceMultiplier: 100
+  _bulletLifetime: 5
+  _bulletRotationOffset: {x: 0, y: 0, z: 0}
+  _player: {fileID: 0}
   _playerAnimator: {fileID: 698679501430086836}
+  _shootingParameter: Shooting
+  _shootAnimationDuration: 0.3
+  _debugLogs: 1
 --- !u!136 &5667368348762039654
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -347,10 +354,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Core::GameOverController
   bgmSource: {fileID: 0}
+  bgmPrefab: {fileID: 1390023892534343365, guid: ff1923b6fad45bd43920f906382bc4ac, type: 3}
   level1Music: {fileID: 8300000, guid: ee194aae9095ad24197a0b17b6d5b804, type: 3}
   level2Music: {fileID: 8300000, guid: 1f856465f1a2dd64c8a7bfcaf4f8f538, type: 3}
   level3Music: {fileID: 8300000, guid: a55311a252f4ffd4982e50193f1c3ee7, type: 3}
   caughtMusic: {fileID: 8300000, guid: 8c8994b54547b284790e60eac07b9be9, type: 3}
+  player: {fileID: 0}
+  gameOverScene: GameOver
+  deathDelay: 1
+  debugLogs: 1
 --- !u!65 &2967588011083560500
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -372,6 +384,71 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.7125777, y: 2.333513, z: 1.4008813}
   m_Center: {x: -0.01166147, y: 0.6667565, z: 0.023657113}
+--- !u!114 &6843789008747007529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8616685848737228372}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 893860be40800814cb5ac5cc0bc60664, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Core::ModularSciFiPack.SimpleFirstPersonController
+  cameraTransform: {fileID: 0}
+  walkSpeed: 3
+  lookSensitivity: 0.12
+  pitchLimit: 80
+  gravity: -9.81
+  animator: {fileID: 0}
+  movingBool: Moving
+  crouchedBool: Crouched
+  speedFloat: Speed
+  hitTrigger: Hit
+  meleeTrigger: Melee
+  deathBool: Dead
+  disableRootMotion: 1
+  debugDamage: 1
+  crouchSpeed: 1.5
+  crouchHeightRatio: 0.6
+  standObstacles:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  maxHP: 100
+  enableBuiltInShooting: 1
+  bulletDamage: 25
+  fireInterval: 0.22
+  gunRange: 60
+  meleeDamage: 35
+  meleeRange: 2
+  meleeCooldown: 0.85
+  combatMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  useLimitedAmmo: 1
+  startingAmmo: 10
+  maxAmmo: 30
+  ammoPickupSFX: {fileID: 8300000, guid: 22c4d27234bf394459cfd7a33e7f30e9, type: 3}
+  emptyAmmoSFX: {fileID: 0}
+  audioSource: {fileID: 0}
+  shootSFX: {fileID: 8300000, guid: 9f5197696ad94f14cb15ccc2de4b8fce, type: 3}
+  meleeSwingSFX: {fileID: 0}
+  meleeHitSFX: {fileID: 0}
+  hurtSFX: {fileID: 0}
+  deathSFX: {fileID: 8300000, guid: d68ec7ad2d74f244aba586456c2c9b1f, type: 3}
+  healSFX: {fileID: 8300000, guid: 6f57a77a31abfdd46a2c293dd6b63267, type: 3}
+  collectibleSFX: {fileID: 8300000, guid: 58d204811a0c34943af6011e294e856b, type: 3}
+  powerupSFX: {fileID: 0}
+  onDeath:
+    m_PersistentCalls:
+      m_Calls: []
+  onShoot:
+    m_PersistentCalls:
+      m_Calls: []
+  onMelee:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1001 &698679501420669396
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 8539696428817236348}
   - component: {fileID: 6796440481684547484}
   - component: {fileID: 9069214371752812518}
+  - component: {fileID: 255028782460794619}
   m_Layer: 0
   m_Name: Bullet
   m_TagString: Bullet
@@ -154,7 +155,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2f9b848b8e5a5d9459879f8bfef65249, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Core::Bullet
-  _goEvent: {fileID: 11400000, guid: 4c9911f1acf9cd84793d7ec6293872bd, type: 2}
+  bulletLifetime: 5
+  impactEffect: {fileID: 0}
+  impactEffectLifetime: 2
+  debugLogs: 1
 --- !u!82 &9069214371752812518
 AudioSource:
   m_ObjectHideFlags: 0
@@ -252,3 +256,23 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &255028782460794619
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6156521412574055426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4ffd8d62a3b4eb4a89d02f7592b7320, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Core::RobotLaserFX
+  mode: 0
+  laserMaterial: {fileID: 2100000, guid: 738f6d7e6eeb2b24787cf6911b3372e6, type: 2}
+  playerColor: {r: 0.08, g: 0.68, b: 1, a: 1}
+  boltLength: 0.75
+  boltWidth: 0.075
+  hideOriginalBulletMesh: 1
+  enemyTracer: {fileID: 0}
+  visualLayer: 0

@@ -1955,6 +1955,7 @@ MonoBehaviour:
   CinemachineCameraTarget: {fileID: 4828192047923922011}
   TopClamp: 89
   BottomClamp: -89
+  animator: {fileID: 0}
 --- !u!1 &1472528145733400
 GameObject:
   m_ObjectHideFlags: 0

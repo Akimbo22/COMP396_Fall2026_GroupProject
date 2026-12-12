@@ -9,15 +9,15 @@ public class EndGoalController : MonoBehaviour
         {
             UnityEngine.SceneManagement.Scene scene = SceneManager.GetActiveScene();
 
-            if(scene.name == "Level01")
+            if(scene.name == "SnowBase")
             {
                 SceneManager.LoadScene(3);
             }
-            if (scene.name == "Level02")
+            if (scene.name == "InnerFacility")
             {
                 SceneManager.LoadScene(4);
             }
-            if (scene.name == "Level03")
+            if (scene.name == "MainFrame")
             {
                 SceneManager.LoadScene(6);
             }
